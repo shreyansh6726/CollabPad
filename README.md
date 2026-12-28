@@ -14,7 +14,7 @@ CollabPad is a modern, real-time, infinite digital whiteboard designed for distr
 - **Spring Boot (v3.3.x)** & **Java 21/24**: Restful API backend architecture.
 - **Spring Security 6 & BCrypt**: Robust authentication flow with secure password hashing.
 - **MongoDB**: Used for persistence of user details and workspaces.
-- **dotenv-java**: Manages database credentials and connection strings securely via `.env`.
+- **spring-dotenv**: Loads database credentials and connection strings from the backend `.env` file.
 
 ---
 
@@ -40,6 +40,8 @@ CollabPad/
     └── pom.xml
 ```
 
+Both `frontend/` and `backend/` include an `.env.example` template for their local configuration.
+
 ---
 
 ## 🚀 Getting Started
@@ -57,7 +59,16 @@ CollabPad/
    ```bash
    cd backend
    ```
-2. Create or customize the `.env` file in the root of the `backend/` directory:
+2. Create the backend `.env` file from the example in the `backend/` directory:
+   - **Windows (PowerShell)**:
+     ```powershell
+     Copy-Item .env.example .env
+     ```
+   - **Linux / macOS**:
+     ```bash
+     cp .env.example .env
+     ```
+   Update `MONGODB_URI` in `.env` if you use a different MongoDB instance:
    ```env
    MONGODB_URI=mongodb://localhost:27017/collabpad
    ```
@@ -81,11 +92,21 @@ The server will start on `http://localhost:8080`.
    ```bash
    cd ../frontend
    ```
-2. Install the node modules:
+2. Create the frontend `.env` file from the example in the `frontend/` directory:
+   - **Windows (PowerShell)**:
+     ```powershell
+     Copy-Item .env.example .env
+     ```
+   - **Linux / macOS**:
+     ```bash
+     cp .env.example .env
+     ```
+   Set `REACT_APP_API_BASE_URL` to your backend authentication API URL if it differs from `http://localhost:8080/api/auth`.
+3. Install the node modules:
    ```bash
    npm install
    ```
-3. Launch the development server:
+4. Launch the development server:
    ```bash
    npm start
    ```
