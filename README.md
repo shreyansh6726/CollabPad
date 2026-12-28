@@ -1,10 +1,10 @@
-# CollabPad 🚀
+# CollabPad 
 
 CollabPad is a modern, real-time, infinite digital whiteboard designed for distributed teams to visually brainstorm, map workflows, and collaborate instantly. Say goodbye to fragmented feedback and static screenshots.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **React (v19)**: Built with dynamic page routing and interactive states.
@@ -18,7 +18,7 @@ CollabPad is a modern, real-time, infinite digital whiteboard designed for distr
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 CollabPad/
@@ -44,7 +44,7 @@ Both `frontend/` and `backend/` include an `.env.example` template for their loc
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Prerequisites
 - **Java Development Kit (JDK) 17 or higher** (JDK 21/24 recommended)
